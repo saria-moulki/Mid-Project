@@ -1,0 +1,895 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* اساسيات الموقع */
+:root {
+    --primary-color:#FF782D;
+    --secondary-color:#555555;
+    --font-primary:Exo;
+    --font-secondary:Jost;
+}
+
+/* كلاسات مختصره */
+.btn-primary {
+    border-radius: 24px;  
+    background-color: var(--primary-color);
+    color: white;
+    font-family: var(--font-secondary);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    border: none;
+    cursor: pointer;
+    padding: 10px 24px;
+}
+
+.btn-secondary {
+    border: 2px solid #9D9D9D;
+    border-radius: 24px;
+    border-width: 2px;
+    font-family: var(--font-secondary);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    cursor: pointer;
+    padding: 10px 24px;
+}
+
+.flex-al-jc {
+    display: flex; align-items: center; justify-content: space-between;
+}
+
+.style-t-primary {
+    font-family: var(--font-primary);
+    font-weight: 600;
+    line-height: 120%;
+}
+
+.style-t-secondary {
+    font-family: var(--font-secondary);
+    font-size: 18px;
+    line-height: 150%;
+    color: var(--secondary-color);
+}
+
+.style-a {
+    text-decoration: none;
+    font-family: var(--font-secondary);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    color: #000000;
+    cursor: pointer;
+}
+
+
+/* تنسيق مشترك */
+.container-Home ,.container-Courses ,.container-Blog ,.container-Contact ,.container-FAQs ,.container-Login {
+    header {
+        nav {
+            width: 100vw;
+            height: 72px;
+            padding: 0px 70px;
+            position: fixed;
+            top: 0;
+            z-index: 3;
+            background-color: white;
+
+            ul {
+                height: 100%;
+                list-style: none;
+                .li1 {width: 84px; padding: 26px 20px;}
+                .li2 {width: 100px; padding: 26px 20px;}
+                .li3 {width: 74px; padding: 26px 20px;}
+                .li4 {width: 97px; padding: 26px 20px; select {border: none;}}
+                .li5 {width: 164px; padding: 26px 20px;}
+
+                    :hover {
+                        color: var(--primary-color);
+                        select {color: var(--primary-color);}
+                    }
+
+                a {
+                    text-decoration: none;
+                    color: black;
+                }
+            }
+
+            .login {
+                gap: 20px;
+            }
+
+            .bars {
+                display: none;
+            }
+        }
+
+        .Breakcrumb {
+            margin-top: 72px;
+            width: 100vw; height: 60px;
+            background-color: #F5F5F5;
+            p {padding: 18px 70px;
+                span {color: Grey;}
+            }
+        }
+    }
+
+    main {
+        .courses , .Articles {
+            .Top-heading {
+                padding: 56px 70px 50px;
+                .search {
+                    gap: 16px;
+                    .box-search {
+                        input {border: none;}
+                        border-bottom: 1px solid black;
+                    }
+                }
+            }
+
+            .oll-courses {
+                max-width: 100%;
+                gap: 35px;
+                :hover {box-shadow: 0px 4px 20px 0px #0000001A;
+                        background: var(--White_grey, #F5F5F5);
+                }
+                .course {
+                    width: 385px; min-height: 474px; border-radius: 20px;
+                    border: 1px solid #EAEAEA;
+
+                    .ph1 {background-image: url(../img/courses-1.png); border-top-left-radius:20px; border-top-right-radius:20px; background-repeat: round; background-size: inherit;}
+                    .ph2 {background-image: url(../img/courses-2.png); border-top-left-radius:20px; border-top-right-radius:20px; background-repeat: round; background-size: inherit;}
+                    .ph3 {background-image: url(../img/courses-3.png); border-top-left-radius:20px; border-top-right-radius:20px; background-repeat: round; background-size: inherit;}
+                    .ph4 {background-image: url(../img/Courses-4.png); border-top-left-radius:20px; border-top-right-radius:20px; background-repeat: round; background-size: inherit;}
+                    .ph5 {background-image: url(../img/Courses-5.png); border-top-left-radius:20px; border-top-right-radius:20px; background-repeat: round; background-size: inherit;}
+                    .ph6 {background-image: url(../img/Courses-6.png); border-top-left-radius:20px; border-top-right-radius:20px; background-repeat: round; background-size: inherit;}
+
+                    .img {
+                        height: 250px; padding: 20px;
+                        button { 
+                            width: 114px; height: 40px; border-radius: 8px;
+                            padding: 8px 12px; background-color: #000000; color: #ffffff; cursor: pointer;
+                            font-family: var(--font-primary); font-weight: 500; font-size: 16px; line-height: 150%;
+                        }
+                    }
+
+                    .Content {
+                        width: 385px;
+                        height: 224px;
+                        padding: 20px;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 16px;
+
+                        p {
+                            span {
+                                color: black;
+                                }
+                        }
+
+                        h4 {
+                            font-size: 20px;
+                        }
+
+                        .meta {
+                            justify-content:start;
+                            gap: 24px;
+                            .time,.Students,.levels,.lessons {
+                                justify-content: start;
+                                gap: 8px;
+                            }
+                        }
+
+                        .line {
+                            width: 320px; height: 1px;
+                            border-bottom:1px solid #EAEAEA ;
+                        }
+
+                        .end-course {
+                            width: 345px; height: 27px;
+                            .mony {
+                                display: flex;
+                                gap: 8px;
+
+                                p {
+                                    font-weight: 500;
+                                    color: #55be24;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .Pagination {
+                gap: 12px;
+                justify-content: center;
+                padding-bottom: 70px;
+                a {
+                    width: 48px; height: 48px; border-radius: 24px;
+                    justify-content: center; border: 1px solid #EAEAEA;
+                }
+                .black {background-color: #000000; color: white;}
+            }
+        }
+    }
+
+    footer {
+        width: 100%;; min-height: 458px;
+        background: #F5F5F5;
+        padding: 50px 70px;
+        .oll-footer {
+            display: flex; gap: 30px; margin-bottom: 50px;
+            max-width: 1226px; min-height: 281px;
+            .logo-f {max-width: 413px; min-height: 131px;
+                p {margin-top: 32px;}
+            }
+
+            .GET-HELP , .PROGRAMS {
+                h4 {font-size: 20px; margin-bottom: 32px;}
+                ul {display: flex; flex-direction: column; color: var(--secondary-color); list-style: none;
+                    a {line-height:250%; color: var(--secondary-color);}
+                }
+            }
+
+            .GET-HELP {width: 191px; min-height: 191px;}
+            .PROGRAMS {width: 191px; min-height: 281px;.color {a {color: var(--primary-color);}}}
+
+            .CONTACT-US {width: 340px; min-height: 218px;
+                h4 {font-size: 20px; margin-bottom: 32px;}
+                .content {display: flex; flex-direction: column; gap: 16px;
+                    .Address,.Tel{
+                    a {line-height: 250%; font-size: 18px;color: var(--secondary-color);}}
+                    .c-media {display: flex; gap: 12px;}
+                }
+            }
+        }
+
+        .p-end {text-align: center; color:var(--secondary-color);}
+    }
+
+    overflow-x: hidden;
+}
+
+
+/* تنسيق كل صفحة */
+.container-Home {
+    header {
+        nav {
+            ul {
+                .li1 {background-color: #F5F5F5; a {color: var(--primary-color);}}
+            }
+        }
+
+        .hero {
+            height: 100vh;
+            background-image: url(../img/hero.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            padding: 230px 70px 0px;
+            h1 {
+                font-size: 48px;
+                width: 520px;
+                height: 116px;
+            }
+
+            p {
+                margin: 24px 0px 20px;
+                width: 520px;
+                height: 54px;
+            }
+
+            .btn {
+                width: 177px;
+                height: 48px;
+            }
+        }
+    }
+
+    main {
+    .Categories , .courses {
+        .title {
+            h2 {
+                font-size: 32px;
+            }
+            p {
+                margin-top: 12px;
+            }
+        }
+    }  
+
+        .Categories {
+            padding: 56px 70px 0px;
+            .btn {
+                width: 161px;
+                height: 48px;
+            }
+
+            .oll-Categories {
+                max-width: 100%;
+                min-height: 515px;
+                display: grid;
+                grid-template-columns: repeat(4,1fr);
+                gap: 31px;
+                padding: 50px;
+                :hover {
+                    box-shadow: 0px 4px 20px 0px #0000001A;
+                    h3 {color: var(--primary-color);}
+                }
+
+                .categroy {
+                    width: 234px;
+                    height: 234px;
+                    border-radius: 20px;
+                    border-width: 1px;
+                    border: 1px solid #EAEAEA;
+                    text-align: center;
+                    padding-top: 58px;
+                    cursor: pointer;
+
+                    h3 {
+                        font-size: 20px;
+                        margin: 24px 0px 12px;
+                    }
+                }
+            }
+
+            .btn-end {
+                width: 161px;
+                height: 48px;
+                padding: 10px 24px;
+                display: none;
+                margin: 25px auto;
+            }
+        }
+
+        .courses {
+            padding: 70px;
+            .btn {
+                width: 139px;
+                height: 48px;
+            }
+
+            .oll-courses {
+                min-height: 474px;
+                margin-top: 50px;
+            }
+
+            .btn-end {
+                width: 139px;
+                height: 48px;
+                padding: 10px 24px;
+                display: none;
+                margin: 25px auto;
+            }
+        }
+
+        .banner {
+            max-width: 100%;
+            min-height: 324px;
+            margin: 0px 70px;
+            background-image:url(../img/banner-home.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            border-radius: 20px;
+            .content {
+                padding: 55px 50px;
+                max-width: 450px; min-height: 215px;
+                h5 {color: var(--secondary-color);}
+                h2 {font-size: 32px; margin: 12px 0px 24px;}
+                .btn {width: 177px; height: 48px; margin-top: 20px;}
+            }
+        }
+
+        .Statistics {
+            max-width: 100%; min-height: 161px;
+            margin: 70px;
+            .oll-Statistics {
+                gap: 30px; 
+                .Statistic {
+                    width: 284px; height: 161px;
+                    border-radius: 20px;
+                    background:#F5F5F5;
+                    text-align: center; padding: 40px;
+                    p { font-size: 32px; color: var(--primary-color); margin-bottom: 16px;}
+                }
+            }
+        }
+
+        .LMS {
+            max-width:100%; min-height: 469px; margin: 0px 70px 70px;
+            .oll-LMS{
+                gap: 125px;
+                img {max-width: 537px; height: 469px;}
+                .content {
+                    max-width: 520px; min-height: 384px;
+                    h2 {font-size: 32px;;margin-bottom: 24px;}
+                    .Certification {display: flex; flex-direction: column; gap: 12px; margin: 16px 0px 20px;
+                        .cert {justify-content: flex-start; gap: 8px;
+                            img {width: 11.726666450500488px;height: 8.9399995803833px;}
+                        }
+                    }
+                    .btn {width: 177px; height: 48px;}
+                }
+            }
+        }
+
+        .banner-LMS {
+            margin: 0px 70px 70px; padding: 0px 18px;
+            max-width: 100%; min-height: 250px;
+            background-image: url(../img/banner-LMS.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            border-radius: 20px;
+            gap: 362px;
+            .logo-p {gap: 32px;
+                .circle {
+                    width: 120px; height: 120px; background-color: white; border-radius: 60px;
+                    justify-content: center;
+                }
+
+                p { font-size: 20px;}
+            }
+
+            .btns {gap: 20px;
+                .btn1 {
+                    width: 156px; height: 48px; border-radius: 24px;
+                    padding: 10px 24px; background-color: none; color: var(--primary-color);
+                    border: 2px solid var(--primary-color);
+                    font-weight: 500;
+                }
+
+                .btn2 {width: 219px; height: 48px;}
+            }
+        }
+    }
+}
+
+.container-Menu {
+    nav {padding: 64px 20px 37px;}
+    ul { list-style: none;
+        li {width: 100vw; height: 67px; padding: 24px 20px;
+            border-bottom: 1px solid #5555553b;
+            a {color: #000000; text-decoration: none;}
+            select {border: none;}
+        }
+        .li1 {background-color: #F5F5F5; a {color: var(--primary-color);}}
+    }
+    .search {
+        margin: 24px 20px 0px; border-bottom: 1px solid black;
+        input{ border: none;}
+    }
+    .btn {margin: 116px 95px;
+        width: 170px; height: 48px;
+    }
+}
+
+.container-Courses {
+    header {
+        nav {
+            ul {
+                .li2 {background-color: #F5F5F5; a {color: var(--primary-color);}}
+            }
+        }
+    }
+
+    main {
+        .courses {
+            .oll-courses {
+                padding: 0px 70px 70px;
+                display: grid;
+                grid-template-columns: repeat(3,1fr);
+            }
+        }
+    }
+}
+
+.container-Blog {
+    header {
+        nav {
+            ul {
+                .li3 {background-color: #F5F5F5; a {color: var(--primary-color);}}
+            }
+        }
+    }
+
+    main {
+        .Articles {
+            .Top-heading {
+                .search {.list {path {fill:var(--primary-color)}}
+                        .view {path {fill:#000000}}
+            }
+            }
+            .oll-Articles {
+                display: flex; flex-direction: column; gap: 30px;
+                max-width: 100%; min-height: 1675px; padding: 0% 70px 30px;
+                    :hover {
+                        box-shadow: 0px 4px 20px 0px #0000001A;
+                        background: #F5F5F5;
+                        h4 {color: var(--primary-color);}
+                        cursor: pointer;
+                    }
+                .Article {
+                    max-width: 100%; min-height: 250px;
+                    justify-content: start; gap: 30px;
+                    border: 1px solid #EAEAEA;
+                    p {
+                        img {display: none;}
+                        margin-top: 16px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.container-Contact {
+    header {
+        nav {
+            ul {
+                .li4 {background-color: #F5F5F5; a {color: var(--primary-color);}
+                    select {background-color: #F5F5F5;color: var(--primary-color);}
+            }
+            }
+        }
+    }
+
+    main {
+        .direct-line {
+            padding: 56px 70px 0px;
+            .oll-direct-line {
+                .content {
+                    max-width: 410px; min-height: 269px;
+                    h1 {font-size: 36px;}
+                    p {margin: 24px 0px 16px;}
+                    .phone {
+                        justify-content: start; gap: 24px;
+                        margin-bottom: 16px; min-height: 58px; align-items: end;
+                        .logo {
+                            width: 56px; height: 56px; justify-content: center;
+                            border-radius: 8px; background: #F5F5F5;
+                            img {width: 32px; height: 32px;}
+                        }
+                    }
+                }
+
+                .map {width: 783px; min-height: 390px; border-radius: 20px;
+                    a {iframe {width: 783px; min-height: 390px;}}
+                }
+            }
+        }
+
+        .Contact {
+            padding: 70px;
+            max-width: 100%; min-height: 408px;
+            .oll-Contact {
+                h2 {font-family: 32px;}
+                p {margin: 20px 0px 30px;}
+                .input {
+                    justify-content: start; gap: 36px;
+                        input {width: 50%; height: 48px; border-radius: 8px;
+                        border: 1px solid  #9D9D9D;padding: 10px 16px; }
+                }
+                textarea {border: 1px solid #9D9D9D;
+                    width: 100%; height: 110px; border-radius: 8px;
+                    margin: 20px 0px;
+                    padding: 10px 16px;
+                }
+                .checkbox {
+                    justify-content: start; align-items: baseline; gap: 4px;
+                    min-height: 27px;
+                }
+                .btn {width: 170px; height: 48px;}
+            }
+        }
+    }
+}
+
+.container-FAQs {
+    header {
+        nav {
+            ul {
+                .li4 {background-color: #F5F5F5; a {color: var(--primary-color);}
+                    select {background-color: #F5F5F5;color: var(--primary-color);}
+                }
+            }
+        }
+    }
+
+    main {
+        .FAQs {
+            padding: 65px 70px 0px;
+            width: 100%; min-height: 933px;
+            .oll-FAQs {
+                display: flex; flex-direction: column; gap: 50px;
+                h2 {font-size: 32px;}
+                .Questions {
+                    display: grid; column-gap: 38px; row-gap: 30px;
+                    grid-template-columns: 50% 50%;
+                    .col {
+                        display: flex; flex-direction: column; gap: 30px;
+                    }
+                    details {
+                        width: 100%;
+                        border-radius: 8px;
+                        background: #F5F5F5; 
+                        summary {
+                            padding: 20px 30px;
+                            list-style: none;
+                            cursor: pointer;
+                            b {display: none;}
+                        }
+                        p {padding: 20px 30px;}
+                    }
+                    details[open] {
+                        summary {
+                            h5 {color: var(--primary-color);}
+                            img {display: none;}
+                            b {display: block;}
+                        }
+                    }
+                }
+                .img-FAQs {max-width: 556px; min-height: 321px; }
+            }
+        }
+    }
+}
+
+.container-Login {
+    header {
+        nav {
+            ul {
+                .li1 {background-color: #F5F5F5; a {color: var(--primary-color);}}
+            }
+        }
+    }
+
+    main {
+        .Login-Register {
+            padding: 56px 70px 70px;
+            max-width: 100%; min-height: 448px;
+            .oll-login-Register {
+                gap: 30px; align-items: start;
+                .Login ,.Register {
+                    border: 1px solid #EAEAEA; border-radius: 20px;
+                    padding: 30px; width: 50%;
+                    display: flex;
+                    flex-direction: column; gap: 30px;
+                    h2 {font-size: 32px;}
+                    .content {
+                        display: flex;
+                        flex-direction: column; gap: 20px;
+                        .input {
+                            display: flex;
+                            flex-direction: column; gap: 30px;
+                            input {
+                            border: 1px solid  #9D9D9D;
+                            border-radius: 8px; padding: 10px 16px;
+                            width: 100%; height: 48px;
+                            }
+                        }
+                        .checkbox {justify-content: start; gap: 4px;
+                        }
+                        .btn {width: 100%; height: 48px;
+                            a {color: white;}
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+/* تنسيق للاجهزه الصغيرة */
+@media screen and (max-width: 992px) {
+/* تنسيق مشترك */
+.container-Home ,.container-Courses ,.container-Blog ,.container-Contact ,.container-FAQs ,.container-Login {
+    overflow-x: hidden;
+    header {
+        nav {
+                height: 90px;
+                padding: 0px 20px;
+
+                ul, .login {display: none;}
+                .bars {display: block;}
+        }
+        .Breakcrumb {margin-top: 87px;
+            p {padding: 20px;}
+        }
+    }
+
+    main {
+        .Categories , .courses , .Statistics , .LMS,.direct-line,.Contact,.Login-Register,.FAQs{
+            .oll-Categories,.oll-courses,.oll-Statistics,.oll-LMS,.oll-Articles,.oll-direct-line,.oll-Contact,.oll-login-Register,.oll-FAQs {display: flex; flex-direction: column;}
+        }
+
+        .courses ,.Articles{
+            .Top-heading {
+                padding: 56px 20px 0px;
+                display: flex; flex-direction: column; gap: 32px;
+            }
+            .oll-courses{
+                gap: 35px;
+                .course ,.end-course {
+                    width: 320px; height: 430px;
+                    .img , .Content {width: 320px;}
+                    .Content {
+                        .end-course {width: 280px;}
+                        .line {width: 280px;}
+                    }
+                }
+            }   
+        }
+    }
+
+    footer {
+        padding: 70px 20px;
+        .oll-footer {
+            display: flex; flex-direction: column; gap: 30px;
+        }
+
+        .p-end {padding-top: 38px;}
+    }
+}
+
+/* تنسيق كل صفحة */
+.container-Home {
+    header {
+        .hero {
+            background-image: url(../img/hero-res.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            text-align: center;
+            padding: 205px 20px 0px;
+            h1 {width: 320px; height: 76px; font-size: 32px;}
+            p {width: 320px; height: 81px;}
+        }
+    }
+
+    main {
+        .Categories , .courses {
+            .Top-heading {.btn {display: none;}}
+            .btn-end {display: block;}
+        }
+
+        .Categories {
+            padding:56px 20px 0px;
+            oll-Categories {gap: 25px; align-items: center;}
+            .btn-end {margin: 25px;}
+        }
+
+        .courses {
+            padding: 70px 21px; 
+        }
+
+        .banner {
+            text-align: center; margin: 0;
+            background: linear-gradient(103.63deg, #B5FFE7 1.83%, #FDC1C1 98.92%);
+        }
+
+        .Statistics {
+            margin: 70px 0px;
+            gap: 30px;
+            padding: 38px;
+        }
+
+        .LMS {
+            margin: 70px 20px;
+            .oll-LMS{
+                img {width: 303px; height: 257px;
+                    order: 2;
+                }
+            }
+        }
+
+        .banner-LMS {
+            margin: 0px; padding: 70px 20px;
+            display: flex; flex-direction: column; gap: 24px;
+            .logo-p,.btns {display: flex; flex-direction: column;}
+
+            .logo-p {gap: 16px;
+                .circle {
+                    width: 80px; height: 80px;}
+            }
+        }
+
+    }
+
+}
+
+.container-Courses{
+    main {
+        .courses {
+            .oll-courses {padding: 50px 20px;}
+        }
+    }
+}
+
+.container-Blog {
+    main {
+        .Articles{
+            .oll-Articles {
+                gap: 35px; padding: 50px 20px;
+                :nth-child(1){order: 1;}
+                :nth-child(2){order: 2;}
+                :nth-child(3){order: 3;}
+                :nth-child(4){order: 6;}
+                :nth-child(5){order: 4;}
+                :nth-child(6){order: 5;}
+                .Article {
+                    display: flex; flex-direction: column;
+                    gap: 16px;
+                    width: 320px; height: 431px; border-radius: 20px;
+                    img {
+                        width: 100%; height: 206px;
+                        border-top-left-radius:20px; border-top-right-radius:20px;
+                        background-repeat: round; background-size: inherit;
+                    }
+                    .content {
+                        padding: 20px;
+                        p {
+                            justify-content: start; gap: 8px;
+                            img {
+                                width: 16px; height: 16px;
+                                display: block;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.container-Contact {
+    main {
+        .direct-line {
+            padding: 56px 20px 30px;
+        }
+        .Contact {
+            padding: 70px 20px;
+            .oll-Contact {
+                gap: 20px;
+                h2 {height: 38px;}
+                .input {flex-direction: column; gap: 20px;
+                    input {width: 100%}
+                }
+                textarea {height: 110px;}
+            }
+        }
+    }
+}
+
+.container-FAQs {
+    main {
+        .FAQs {
+            padding: 56px 20px 0px;
+            .oll-FAQs {
+                .Questions {
+                    display: flex; flex-direction: column; gap: 16px;
+                }
+            }
+        }
+    }
+}
+
+.container-Login {
+    main {
+        .Login-Register {
+            padding: 56px 20px 70px;
+            .oll-login-Register {
+                gap: 30px;
+                .Login ,.Register {
+                    padding: 30px 20px;
+                    width: 100%;
+                }
+            }
+        }
+    }
+}
+
+}
